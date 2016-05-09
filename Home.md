@@ -1,6 +1,9 @@
-Luasys is a grab bag of system tools that can be used by lua developers to build performant applications based on a number of posix interfaces.
+#Luasys 
+
+Luasysis a grab bag of system tools that can be used by lua developers to build performant applications based on a number of posix interfaces.
 
 The following is an alphabetic listing of components:
+
 	chroot
 	curdir
 	daemonize
@@ -58,3 +61,6 @@ The following is an alphabetic listing of components:
 	times
 	toint
     xpcall
+
+
+Luasys was written by Nodir Temirkhodjaev
