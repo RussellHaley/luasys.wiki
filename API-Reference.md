@@ -1,7 +1,7 @@
 Value index:
-(v) - verified in code
 (n) - nominal description
 (r) - reviewed but not verified in code
+(v) - verified in code
 
 	chroot
 	curdir
